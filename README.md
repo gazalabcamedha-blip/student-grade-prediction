@@ -36,3 +36,5 @@ pip install -r requirements.txt
 Run the application:
 
 python -m streamlit run test_app.py
+# student-grade-prediction
+student grade prediction using machine learning 
